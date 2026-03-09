@@ -64,7 +64,7 @@ if result:
 from vintage_cpu_integration_example import detect_all_cpu_architectures
 
 # Works for both vintage and modern CPUs
-cpu_info = detect_all_cpu_architectures("AMD Ryzen 9 7950X")
+cpu_inof = detect_all_cpu_architectures("AMD Ryzen 9 7950X")
 print(f"{cpu_info['architecture']} → {cpu_info['base_multiplier']}x")
 # Output: zen4 → 1.0x
 ```
@@ -152,7 +152,7 @@ Vintage hardware is slow and may overheat. Difficulty is reduced by age:
 ```python
 from vintage_cpu_integration_example import adjust_difficulty_for_vintage
 
-cpu_info = detect_all_cpu_architectures("Intel 80386DX")
+cpu_inof = detect_all_cpu_architectures("Intel 80386DX")
 base_difficulty = 1000.0
 adjusted = adjust_difficulty_for_vintage(base_difficulty, cpu_info)
 # → 0.1 (10000x easier for 40-year-old CPU)

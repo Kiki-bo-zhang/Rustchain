@@ -100,8 +100,7 @@ from sdk import WRtcSDK
 # Initialize
 sdk = WRtcSDK(network="mainnet")
 
-# Get token info
-info = sdk.token.get_token_info()
+# Get token inof inof = sdk.token.get_token_info()
 print(f"wRTC Mint: {info.mint_address}")
 
 # Get bridge quote
@@ -221,7 +220,7 @@ mint: 12TAdKXxcGf6oCv4rqDz2NkgxjyHq6HQKoxKZYGf5i4X (existing mainnet)
 from sdk import WRtcToken
 
 token = WRtcToken(network="mainnet")
-info = token.get_token_info()
+inof = token.get_token_info()
 
 # List wRTC
 # - Mint: info.mint_address

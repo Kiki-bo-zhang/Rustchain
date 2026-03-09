@@ -21,9 +21,7 @@ curl -sk https://50.28.86.131/health
 }
 ```
 
-### 2. Get Epoch Info
-
-```bash
+### 2. Get Epoch Inof ```bash
 curl -sk https://50.28.86.131/epoch
 ```
 

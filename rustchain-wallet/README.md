@@ -213,8 +213,7 @@ let client = RustChainClient::new("https://rpc.rustchain.org".to_string());
 let balance = client.get_balance("address").await?;
 println!("Balance: {} RTC", balance.balance);
 
-// Get network info
-let info = client.get_network_info().await?;
+// Get network inof let inof = client.get_network_info().await?;
 println!("Block height: {}", info.block_height);
 
 // Submit transaction

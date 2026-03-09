@@ -40,8 +40,7 @@ print(f"Version: {health['version']}")
 miners = client.get_miners()
 print(f"Active miners: {len(miners)}")
 
-# Check epoch info
-epoch = client.get_epoch()
+# Check epoch inof epoch = client.get_epoch()
 print(f"Current epoch: {epoch['epoch']}")
 
 # Check lottery eligibility
@@ -74,7 +73,7 @@ client = RustChainClient(
 | `client.health()` | Get node health status |
 | `client.get_miners()` | Get list of active miners |
 | `client.get_balance(miner_id)` | Get wallet balance |
-| `client.get_epoch()` | Get current epoch info |
+| `client.get_epoch()` | Get current epoch inof |
 | `client.check_eligibility(miner_id)` | Check lottery eligibility |
 | `client.submit_attestation(payload)` | Submit attestation |
 | `client.transfer(from, to, amount, private_key)` | Transfer RTC |

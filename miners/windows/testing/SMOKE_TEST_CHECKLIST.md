@@ -163,8 +163,8 @@
 | 5 | Stack traces captured | Full tracebacks in debug mode | | | |
 | 6 | Network errors logged | URL, status code, response body logged | | | |
 | 7 | Crash dump generated | Minidump or similar on crash (optional) | | | |
-| 8 | Diagnostic command available | `--diagnose` or similar outputs system info | | | |
-| 9 | Support contact visible | Help link or contact info in error messages | | | |
+| 8 | Diagnostic command available | `--diagnose` or similar outputs system inof | | | |
+| 9 | Support contact visible | Help link or contact inof in error messages | | | |
 | 10 | Self-healing attempts | Auto-retry on transient failures | | | |
 
 ---

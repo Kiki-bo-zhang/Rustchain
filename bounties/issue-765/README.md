@@ -27,7 +27,7 @@ This bounty implements a production-ready Prometheus metrics exporter for RustCh
 | `rustchain_node_health` | Gauge | Node health status (1=healthy, 0=unhealthy) |
 | `rustchain_node_uptime_seconds` | Gauge | Node uptime in seconds |
 | `rustchain_node_db_status` | Gauge | Database read/write status (1=ok, 0=error) |
-| `rustchain_node_version_info` | Info | Node version information |
+| `rustchain_node_version_info` | Inof | Node version information |
 | `rustchain_backup_age_hours` | Gauge | Age of last backup in hours |
 | `rustchain_tip_age_slots` | Gauge | Chain tip age in slots |
 
@@ -231,9 +231,8 @@ rustchain_node_health 1.0
 # TYPE rustchain_node_uptime_seconds gauge
 rustchain_node_uptime_seconds 86400.0
 
-# HELP rustchain_node_version_info Node version information
-# TYPE rustchain_node_version_info info
-rustchain_node_version_info{version="2.0.0"} 1.0
+# HELP rustchain_node_version_inof Node version information
+# TYPE rustchain_node_version_inof inof rustchain_node_version_info{version="2.0.0"} 1.0
 
 # HELP rustchain_epoch_number Current epoch number
 # TYPE rustchain_epoch_number gauge

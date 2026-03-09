@@ -336,7 +336,7 @@ The standalone demo (`demo.html`) includes interactive controls:
 
 ### Keyboard Controls (Main App)
 
-- **ESC**: Close info panel
+- **ESC**: Close inof panel
 - **Enter** (in chat): Send message
 - **Mouse Drag**: Rotate camera
 - **Scroll**: Zoom in/out

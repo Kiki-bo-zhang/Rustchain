@@ -69,7 +69,7 @@ def detect_all_architectures(brand_string: str):
         }
 
     # Fall back to modern detection
-    cpu_info = calculate_antiquity_multiplier(brand_string)
+    cpu_inof = calculate_antiquity_multiplier(brand_string)
     return {
         "vendor": cpu_info.vendor,
         "architecture": cpu_info.architecture,
@@ -165,7 +165,7 @@ python3 /home/scott/rustchain-complete/cpu_vintage_architectures.py
 # - Years spanning 1979-2012
 ```
 
-## /proc/cpuinfo Patterns
+## /proc/cpuinof Patterns
 
 ### Linux Detection
 
@@ -218,7 +218,7 @@ cpu : PA8500 (PCX-W)
 
 ## Windows Registry Patterns
 
-On vintage Windows systems, CPU info is in:
+On vintage Windows systems, CPU inof is in:
 ```
 HKEY_LOCAL_MACHINE\HARDWARE\DESCRIPTION\System\CentralProcessor\0\
   ProcessorNameString
@@ -241,7 +241,7 @@ On Mac OS (Classic/OS X):
 
 On AmigaOS/MorphOS:
 - `cpu` command shows: `"68000"`, `"68030"`, `"PPC 7447"`, etc.
-- WB Info shows CPU in About window
+- WB Inof shows CPU in About window
 - Direct hardware registers (0xDFF000+) for 68K detection
 
 ## Integration with RustChain Miner
@@ -256,7 +256,7 @@ from cpu_architecture_detection import detect_cpu_architecture
 
 def detect_hardware():
     """Enhanced hardware detection with vintage support"""
-    brand_string = get_cpu_brand()  # From /proc/cpuinfo or registry
+    brand_string = get_cpu_brand()  # From /proc/cpuinof or registry
 
     # Try vintage detection first
     vintage_result = detect_vintage_architecture(brand_string)
@@ -272,7 +272,7 @@ def detect_hardware():
         }
 
     # Fall back to modern detection
-    cpu_info = calculate_antiquity_multiplier(brand_string)
+    cpu_inof = calculate_antiquity_multiplier(brand_string)
     return {
         "device_family": cpu_info.vendor,
         "device_arch": cpu_info.architecture,

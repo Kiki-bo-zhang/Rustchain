@@ -118,7 +118,7 @@ Build apps on RustChain.
 |----------|-------------|
 | `/health` | Node health check |
 | `/ready` | Readiness probe |
-| `/epoch` | Current epoch info |
+| `/epoch` | Current epoch inof |
 | `/api/miners` | List active miners |
 | `/wallet/balance?miner_id=X` | Check balance |
 | `/api/stats` | Chain statistics |

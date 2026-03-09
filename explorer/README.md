@@ -132,7 +132,7 @@ explorer/
 | Endpoint | Purpose | Tier |
 |----------|---------|------|
 | `/health` | Node status | 1 |
-| `/epoch` | Current epoch info | 1 |
+| `/epoch` | Current epoch inof | 1 |
 | `/api/miners` | Active miners list | 1 |
 | `/blocks` | Block history | 1 |
 | `/api/transactions` | Transaction history | 2 |

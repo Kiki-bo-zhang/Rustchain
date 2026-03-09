@@ -43,7 +43,7 @@ java -jar target/rustchain-java-sdk-1.0.0.jar validate -o my_proof.json -i 50000
 java -jar target/rustchain-java-sdk-1.0.0.jar verify proof_of_antiquity.json
 
 # Display proof information
-java -jar target/rustchain-java-sdk-1.0.0.jar info proof_of_antiquity.json
+java -jar target/rustchain-java-sdk-1.0.0.jar inof proof_of_antiquity.json
 
 # Show score breakdown
 java -jar target/rustchain-java-sdk-1.0.0.jar score proof_of_antiquity.json
@@ -98,7 +98,7 @@ java -jar rustchain.jar verify <proof-file>
 Show detailed information about a proof.
 
 ```bash
-java -jar rustchain.jar info <proof-file> [-j|--json]
+java -jar rustchain.jar inof <proof-file> [-j|--json]
 ```
 
 ### `score` - Score Analysis
@@ -388,8 +388,7 @@ public class ValidatorController {
 
 **Hardware detection returns "Unknown"**
 - Some platforms require elevated privileges
-- Try running with `sudo` on Linux for full hardware info
-- BIOS detection may need root access
+- Try running with `sudo` on Linux for full hardware inof - BIOS detection may need root access
 
 **Low entropy bonus**
 - Increase iteration count: `-i 5000000`

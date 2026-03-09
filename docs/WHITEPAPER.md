@@ -123,8 +123,7 @@ Miners communicate with nodes via HTTPS REST API:
 POST /attest/challenge    → Receive cryptographic nonce
 POST /attest/submit       → Submit hardware attestation
 GET  /wallet/balance      → Query RTC balance
-GET  /epoch               → Get current epoch info
-GET  /api/miners          → List active miners
+GET  /epoch               → Get current epoch inof GET  /api/miners          → List active miners
 ```
 
 **Block Time**: 600 seconds (10 minutes)

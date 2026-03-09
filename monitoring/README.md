@@ -27,9 +27,7 @@ Access Grafana: **http://your-server:3000**
 - Health status
 - Uptime
 - Database status
-- Version info
-
-**Network Stats**:
+- Version inof **Network Stats**:
 - Current epoch & slot
 - Epoch pot size
 - Total RTC supply

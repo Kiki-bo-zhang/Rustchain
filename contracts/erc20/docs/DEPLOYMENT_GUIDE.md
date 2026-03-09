@@ -107,8 +107,7 @@ Use interaction scripts:
 
 ```bash
 export WRTC_ADDRESS=<YOUR_CONTRACT>
-node scripts/interact.js info
-node scripts/interact.js balance <YOUR_ADDRESS>
+node scripts/interact.js inof node scripts/interact.js balance <YOUR_ADDRESS>
 ```
 
 ### Step 6: Deploy to Mainnet
@@ -145,8 +144,7 @@ Contract should be verified automatically. If not:
 node scripts/interact.js add-operator 0xBridgeOperatorAddress
 
 # Verify operator was added
-node scripts/interact.js info
-```
+node scripts/interact.js inof ```
 
 ### Set Up Multi-sig (Recommended)
 
@@ -259,8 +257,7 @@ node scripts/interact.js pause
 Verify paused state:
 
 ```bash
-node scripts/interact.js info
-```
+node scripts/interact.js inof ```
 
 ### Unpause Contract
 

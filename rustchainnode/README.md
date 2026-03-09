@@ -43,7 +43,7 @@ rustchainnode dashboard
 | `rustchainnode init --wallet <name>` | Initialize config + hardware detection |
 | `rustchainnode start` | Start the attestation node |
 | `rustchainnode stop` | Stop a running daemon |
-| `rustchainnode status` | Node status + epoch info |
+| `rustchainnode status` | Node status + epoch inof |
 | `rustchainnode config` | Show current configuration |
 | `rustchainnode dashboard` | TUI health dashboard |
 | `rustchainnode install-service` | Install systemd/launchd service |

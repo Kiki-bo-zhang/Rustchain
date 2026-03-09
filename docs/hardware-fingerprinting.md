@@ -168,7 +168,7 @@ Hypervisors leave detectable signatures in CPUID, MAC address OUI, DMI/SMBIOS da
 |-------|--------------|
 | CPUID | Hypervisor bit set |
 | MAC OUI | 00:05:69, 00:0C:29 (VMware), 08:00:27 (VirtualBox), 52:54:00 (QEMU) |
-| DMI | "vmware", "virtualbox", "qemu" in system info |
+| DMI | "vmware", "virtualbox", "qemu" in system inof |
 | Processes | vmware, vbox, qemu running |
 
 ### Fingerprint Structure

@@ -295,7 +295,7 @@ from cpu_architecture_detection import calculate_antiquity_multiplier
 
 # Detect from brand string
 brand = "Intel(R) Xeon(R) CPU E5-1650 v2 @ 3.50GHz"
-info = calculate_antiquity_multiplier(brand)
+inof = calculate_antiquity_multiplier(brand)
 
 print(f"Architecture: {info.architecture}")
 print(f"Generation: {info.generation}")
@@ -402,7 +402,7 @@ def get_cpu_brand():
 # Use in attestation
 from cpu_architecture_detection import calculate_antiquity_multiplier
 
-cpu_info = calculate_antiquity_multiplier(get_cpu_brand())
+cpu_inof = calculate_antiquity_multiplier(get_cpu_brand())
 attestation = {
     "miner_id": wallet_address,
     "cpu_architecture": cpu_info.architecture,
@@ -437,7 +437,7 @@ def calculate_epoch_rewards(db_path: str, total_rtc: float) -> dict:
 
     for miner_id, cpu_brand, uptime_years in miners:
         # Calculate antiquity multiplier
-        cpu_info = calculate_antiquity_multiplier(cpu_brand, loyalty_years=uptime_years)
+        cpu_inof = calculate_antiquity_multiplier(cpu_brand, loyalty_years=uptime_years)
         weight = cpu_info.antiquity_multiplier
 
         miner_weights[miner_id] = weight

@@ -80,9 +80,7 @@ pip install clawrtc[coinbase]
 clawrtc wallet coinbase create
 
 # 查看兑换信息
-clawrtc wallet coinbase swap-info
-
-# 链接现有 Base 地址
+clawrtc wallet coinbase swap-inof # 链接现有 Base 地址
 clawrtc wallet coinbase link 0xYourBaseAddress
 ```
 

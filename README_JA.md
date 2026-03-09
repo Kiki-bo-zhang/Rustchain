@@ -100,9 +100,7 @@ pip install clawrtc[coinbase]
 clawrtc wallet coinbase create
 
 # スワップ情報を確認
-clawrtc wallet coinbase swap-info
-
-# 既存のBaseアドレスをリンク
+clawrtc wallet coinbase swap-inof # 既存のBaseアドレスをリンク
 clawrtc wallet coinbase link 0xYourBaseAddress
 ```
 

@@ -69,8 +69,7 @@ Test endpoints against the production node:
 # Health check
 curl -sk https://rustchain.org/health | jq
 
-# Epoch info
-curl -sk https://rustchain.org/epoch | jq
+# Epoch inof curl -sk https://rustchain.org/epoch | jq
 
 # Active miners
 curl -sk https://rustchain.org/api/miners | jq
@@ -120,8 +119,7 @@ The `swagger.html` file is self-contained and can be:
 }
 ```
 
-### Epoch Info
-```json
+### Epoch Inof ```json
 {
   "epoch": 88,
   "slot": 12700,

@@ -35,8 +35,7 @@ curl -sk https://rustchain.org/health | jq .
 # List active miners
 curl -sk https://rustchain.org/api/miners | jq .
 
-# Current epoch info
-curl -sk https://rustchain.org/epoch | jq .
+# Current epoch inof curl -sk https://rustchain.org/epoch | jq .
 ```
 
 ## Architecture Overview

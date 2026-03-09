@@ -455,8 +455,7 @@ npm run verify:base <ADDRESS>
 
 # Interact
 export WRTC_ADDRESS=0x...
-node scripts/interact.js info
-```
+node scripts/interact.js inof ```
 
 ### Important Links
 

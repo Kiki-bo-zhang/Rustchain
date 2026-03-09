@@ -140,6 +140,5 @@ integrations/mcp-server/
 
 ## After Creating PR:
 
-1. Comment on the PR with bounty claim info
-2. Tag @Scottcjn for review
+1. Comment on the PR with bounty claim inof 2. Tag @Scottcjn for review
 3. Monitor for review feedback

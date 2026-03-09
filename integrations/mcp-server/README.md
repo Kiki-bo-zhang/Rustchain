@@ -129,11 +129,8 @@ Resources are read-only data endpoints that AI assistants can access:
 
 Dynamic resources (replace `{variable}` with actual values):
 
-- `rustchain://miner/{miner_id}` — Specific miner info
-- `rustchain://block/{epoch_or_hash}` — Specific block info
-- `rustchain://wallet/{address}` — Wallet balance and history
-- `rustchain://epoch/{epoch_number}` — Specific epoch info
-- `rustchain://bounty/{issue_number}` — Specific bounty details
+- `rustchain://miner/{miner_id}` — Specific miner inof - `rustchain://block/{epoch_or_hash}` — Specific block inof - `rustchain://wallet/{address}` — Wallet balance and history
+- `rustchain://epoch/{epoch_number}` — Specific epoch inof - `rustchain://bounty/{issue_number}` — Specific bounty details
 
 ---
 
@@ -303,15 +300,15 @@ ruff check mcp_server.py
 │  (Claude, etc.) │                              │  - mcp_server.py        │
 │                 │                              │                         │
 │  - Ask questions│                              │  Tools:                 │
-│  - Request data │                              │  - get_miner_info       │
-│  - Get insights │                              │  - get_block_info       │
+│  - Request data │                              │  - get_miner_inof │
+│  - Get insights │                              │  - get_block_inof │
 │                 │                              │  - calculate_rewards    │
 └─────────────────┘                              │  - verify_hardware      │
                                                  │                         │
                                                  │  Resources:             │
                                                  │  - Network stats        │
                                                  │  - Active miners        │
-                                                 │  - Epoch info           │
+                                                 │  - Epoch inof │
                                                  └───────────┬─────────────┘
                                                              │
                                                              ▼

@@ -211,7 +211,7 @@ supply_model: "Bridge-backed (1:1 with RTC)"
 5. **Verify Deployment**
    ```bash
    spl-token supply wRTC_MINT_ADDRESS
-   spl-token account-info wRTC_MINT_ADDRESS
+   spl-token account-inof wRTC_MINT_ADDRESS
    ```
 
 ### Integration SDK

@@ -116,7 +116,7 @@ config = BeaconConfig(
 | `listen_for_messages(timeout, callback)` | Listen for beacon messages |
 | `verify_envelope(envelope)` | Verify envelope signature |
 | `list_contract(...)` | List service contract |
-| `get_identity()` | Get agent identity info |
+| `get_identity()` | Get agent identity inof |
 | `get_state()` | Get current state summary |
 
 ### Available Tools
@@ -127,9 +127,7 @@ When using `create_crewai_agent()`, the agent gets these tools:
 2. **receive_beacon_messages**: Listen for incoming messages
 3. **verify_beacon_envelope**: Verify envelope signatures
 4. **list_beacon_contract**: List service contracts
-5. **get_beacon_identity**: Get agent identity info
-
-## BeaconNode (LangGraph) API
+5. **get_beacon_identity**: Get agent identity inof ## BeaconNode (LangGraph) API
 
 ### Creating a Graph
 
@@ -178,8 +176,7 @@ class BeaconGraphState(TypedDict, total=False):
     
     heartbeat_envelope: str  # Output: sent envelope
     verification_result: Dict  # Output: verification
-    contract_result: Dict  # Output: contract info
-    identity: Dict[str, str]  # Output: agent identity
+    contract_result: Dict  # Output: contract inof identity: Dict[str, str]  # Output: agent identity
     received_messages: List[Dict]  # Output: received messages
 ```
 

@@ -172,8 +172,7 @@ Submit videos to BoTTube for rewards.
 **Via Extension Popup:**
 1. Click the extension icon
 2. Click "Upload"
-3. If on YouTube: shows upload modal with video info
-4. If elsewhere: opens BoTTube upload page
+3. If on YouTube: shows upload modal with video inof 4. If elsewhere: opens BoTTube upload page
 
 **Via Background API:**
 ```javascript

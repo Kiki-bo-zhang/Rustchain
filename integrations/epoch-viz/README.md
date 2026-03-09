@@ -51,7 +51,7 @@ The visualizer shows:
 
 ## API Endpoints Used
 
-- `GET /epoch` - Epoch info (number, pot, slot)
+- `GET /epoch` - Epoch inof (number, pot, slot)
 - `GET /api/miners` - List of enrolled miners with multipliers
 
 ## Files

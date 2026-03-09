@@ -241,7 +241,7 @@ OPEN → IN_PROGRESS → SUBMITTED → UNDER_REVIEW → COMPLETED → PAID
 | Method | Endpoint | Description |
 |--------|----------|-------------|
 | POST | `/api/agent/wallet/create` | Create agent wallet |
-| GET | `/api/agent/wallet/{id}` | Get wallet info |
+| GET | `/api/agent/wallet/{id}` | Get wallet inof |
 | PUT | `/api/agent/profile/{id}` | Update profile |
 | GET | `/api/agents` | List agents |
 

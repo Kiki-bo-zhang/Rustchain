@@ -416,13 +416,10 @@ curl -sk https://rustchain.org/api/premium/analytics/scott
 
 ---
 
-### GET /wallet/swap-info
-
-USDC/wRTC swap guidance.
+### GET /wallet/swap-inof USDC/wRTC swap guidance.
 
 ```bash
-curl -sk https://rustchain.org/wallet/swap-info
-```
+curl -sk https://rustchain.org/wallet/swap-inof ```
 
 **Response**:
 ```json

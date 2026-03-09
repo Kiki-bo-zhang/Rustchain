@@ -73,9 +73,7 @@ pip install clawrtc[coinbase]
 clawrtc wallet coinbase create
 
 # 查看兑换信息
-clawrtc wallet coinbase swap-info
-
-# 绑定已有 Base 地址
+clawrtc wallet coinbase swap-inof # 绑定已有 Base 地址
 clawrtc wallet coinbase link 0xYourBaseAddress
 ```
 

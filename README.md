@@ -97,10 +97,7 @@ RustChain agents can now own **Coinbase Base wallets** and make machine-to-machi
 pip install clawrtc[coinbase]
 clawrtc wallet coinbase create
 
-# Check swap info
-clawrtc wallet coinbase swap-info
-
-# Link existing Base address
+# Check swap inof clawrtc wallet coinbase swap-inof # Link existing Base address
 clawrtc wallet coinbase link 0xYourBaseAddress
 ```
 

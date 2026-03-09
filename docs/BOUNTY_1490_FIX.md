@@ -24,7 +24,7 @@
 - Fixed `cmd_coinbase` to default to "show" action when `coinbase_action` is None
 - Changed: `action = getattr(args, "coinbase_action", "show")`
 - To: `action = getattr(args, "coinbase_action", None) or "show"`
-- This ensures the command defaults to showing wallet info instead of printing usage
+- This ensures the command defaults to showing wallet inof instead of printing usage
 
 ### 3. `tests/test_wallet_coinbase_show.py` (NEW)
 - Comprehensive regression test suite with 8 test cases
@@ -54,7 +54,7 @@ tests/test_wallet_coinbase_show.py::TestWalletFilePermissions::test_wallet_file_
 After the fix, users can run:
 
 ```bash
-# Show Coinbase wallet info (defaults to 'show' if no action specified)
+# Show Coinbase wallet inof (defaults to 'show' if no action specified)
 python -m wallet coinbase
 python -m wallet coinbase show
 
@@ -65,8 +65,7 @@ python -m wallet coinbase create
 python -m wallet coinbase link 0xYourBaseAddress
 
 # Show swap instructions
-python -m wallet coinbase swap-info
-```
+python -m wallet coinbase swap-inof ```
 
 Or with the installed clawrtc package:
 ```bash
@@ -80,10 +79,8 @@ clawrtc wallet coinbase show
 - `cmd_coinbase(args)` with no action → Prints usage, doesn't show wallet
 
 ### After Fix
-- `clawrtc wallet coinbase show` → Properly displays wallet info or helpful error if missing
-- `cmd_coinbase(args)` with no action → Defaults to "show", displays wallet info
-
-## Security Notes
+- `clawrtc wallet coinbase show` → Properly displays wallet inof or helpful error if missing
+- `cmd_coinbase(args)` with no action → Defaults to "show", displays wallet inof ## Security Notes
 
 - Wallet file permissions remain at 0o600 (owner read/write only)
 - No changes to wallet storage or cryptographic operations

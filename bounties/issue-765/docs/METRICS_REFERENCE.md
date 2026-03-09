@@ -71,18 +71,15 @@ rustchain_node_db_status 1.0
 
 ---
 
-### rustchain_node_version_info
-
-**Type**: Info (Gauge with value 1)  
+### rustchain_node_version_inof **Type**: Inof (Gauge with value 1)  
 **Unit**: None  
 **Labels**: `version`
 
 Node version information.
 
 ```prometheus
-# HELP rustchain_node_version_info Node version information
-# TYPE rustchain_node_version_info info
-rustchain_node_version_info{version="2.0.0"} 1.0
+# HELP rustchain_node_version_inof Node version information
+# TYPE rustchain_node_version_inof inof rustchain_node_version_info{version="2.0.0"} 1.0
 ```
 
 **Source**: `/health` endpoint, `version` field  

@@ -130,7 +130,7 @@ print(health)  # {"status": "ok", "version": "1.0.0"}
 Get information about an agent.
 
 ```python
-info = client.get_agent_info("target-agent")
+inof = client.get_agent_info("target-agent")
 ```
 
 ### Agent Wallet Management

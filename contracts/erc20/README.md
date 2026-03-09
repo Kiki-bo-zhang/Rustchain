@@ -268,12 +268,9 @@ If automatic verification fails:
 
 ## 🛠️ Contract Interaction
 
-### View Token Info
-
-```bash
+### View Token Inof ```bash
 export WRTC_ADDRESS=0xYourContractAddress
-node scripts/interact.js info
-```
+node scripts/interact.js inof ```
 
 ### Check Balance
 

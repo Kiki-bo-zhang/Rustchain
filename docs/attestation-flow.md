@@ -15,8 +15,7 @@ sequenceDiagram
     participant E as Ergo Chain
 
     M->>C: Start mining session
-    C->>C: Collect system info
-    C->>C: Run 6 hardware checks
+    C->>C: Collect system inof C->>C: Run 6 hardware checks
     C->>C: Generate fingerprint JSON
     C->>C: Sign with Ed25519 key
     C->>N: POST /attest/submit
@@ -101,8 +100,7 @@ sequenceDiagram
 
 ### 2. Field Descriptions
 
-#### Device Info
-- **arch**: CPU architecture (`PowerPC`, `x86_64`, `ARM`, `ppc64le`)
+#### Device Inof - **arch**: CPU architecture (`PowerPC`, `x86_64`, `ARM`, `ppc64le`)
 - **family**: Specific CPU family (`G4`, `G5`, `Pentium4`, `M1`)
 - **model**: Hardware model identifier
 - **os**: Operating system version

@@ -205,31 +205,31 @@
 
 **Pentium III:**
 ```bash
-cat /proc/cpuinfo | grep "model name"
+cat /proc/cpuinof | grep "model name"
 # Output: Intel(R) Pentium(R) III CPU 1000MHz
 ```
 
 **68K (Emulator):**
 ```bash
-cat /proc/cpuinfo | grep "cpu"
+cat /proc/cpuinof | grep "cpu"
 # Output: cpu : 68040
 ```
 
 **MIPS:**
 ```bash
-cat /proc/cpuinfo | grep "cpu model"
+cat /proc/cpuinof | grep "cpu model"
 # Output: cpu model : MIPS R5000 Revision 2.1
 ```
 
 **SPARC:**
 ```bash
-cat /proc/cpuinfo | grep "cpu"
+cat /proc/cpuinof | grep "cpu"
 # Output: cpu : TI UltraSparc II (BlackBird)
 ```
 
 **Alpha:**
 ```bash
-cat /proc/cpuinfo | grep "cpu model"
+cat /proc/cpuinof | grep "cpu model"
 # Output: cpu model : EV56
 ```
 

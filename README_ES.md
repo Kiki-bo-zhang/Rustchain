@@ -98,9 +98,7 @@ pip install clawrtc[coinbase]
 clawrtc wallet coinbase create
 
 # Verificar información de swap
-clawrtc wallet coinbase swap-info
-
-# Vincular dirección Base existente
+clawrtc wallet coinbase swap-inof # Vincular dirección Base existente
 clawrtc wallet coinbase link 0xTuDireccionBase
 ```
 

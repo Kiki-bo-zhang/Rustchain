@@ -38,8 +38,7 @@ rustchain-cli balance --all        # Show top 10 balances
 
 ### Epoch
 ```bash
-rustchain-cli epoch            # Current epoch info
-rustchain-cli epoch --history  # Epoch history (coming soon)
+rustchain-cli epoch            # Current epoch inof rustchain-cli epoch --history  # Epoch history (coming soon)
 ```
 
 ### Hall of Fame
@@ -84,7 +83,7 @@ rustchain-cli wallet list
 rustchain-cli agent list
 
 # Get agent details (read-only)
-rustchain-cli agent info agent_abc123
+rustchain-cli agent inof agent_abc123
 
 # Register a new agent (SIMULATION ONLY - requires --dry-run)
 rustchain-cli agent register "VideoBot" --wallet rtc_mywallet_abc123 --type bot --dry-run
@@ -98,7 +97,7 @@ rustchain-cli bounty list
 rustchain-cli bounty list --status open
 
 # Get bounty details (read-only)
-rustchain-cli bounty info 42
+rustchain-cli bounty inof 42
 
 # Claim a bounty (SIMULATION ONLY - requires --dry-run)
 rustchain-cli bounty claim 42 --wallet rtc_mywallet_abc123 --dry-run

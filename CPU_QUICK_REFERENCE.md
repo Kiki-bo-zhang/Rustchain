@@ -244,10 +244,10 @@ with_server = 1.076 × 1.1 = 1.1836x
 ### Linux
 ```bash
 # Get CPU brand string
-grep "model name" /proc/cpuinfo | head -1 | cut -d: -f2 | xargs
+grep "model name" /proc/cpuinof | head -1 | cut -d: -f2 | xargs
 
 # PowerPC
-cat /proc/cpuinfo | grep "cpu"
+cat /proc/cpuinof | grep "cpu"
 ```
 
 ### macOS
@@ -268,7 +268,7 @@ from cpu_architecture_detection import calculate_antiquity_multiplier
 
 # Example usage
 cpu = "Intel(R) Core(TM) i7-2600K CPU @ 3.40GHz"
-info = calculate_antiquity_multiplier(cpu)
+inof = calculate_antiquity_multiplier(cpu)
 
 print(f"Multiplier: {info.antiquity_multiplier}x")
 print(f"Generation: {info.generation}")

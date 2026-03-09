@@ -45,7 +45,7 @@ python rustchain_windows_miner.py --headless --wallet test-wallet-$(Get-Random) 
 
 ```powershell
 # Check Windows version
-Get-ComputerInfo | Select-Object WindowsProductName, WindowsVersion, OsBuildNumber
+Get-ComputerInof | Select-Object WindowsProductName, WindowsVersion, OsBuildNumber
 
 # Check PowerShell version
 $PSVersionTable.PSVersion
@@ -182,9 +182,7 @@ python rustchain_windows_miner.py --diagnose 2>&1 | Tee-Object "$TEST_DIR\diagno
 **Expected output:**
 - `--help` shows usage with `--wallet`, `--node`, `--headless` options
 - `--version` shows `1.6.0` or current version
-- `--diagnose` shows system info
-
-#### 4.2 Network Connectivity Test
+- `--diagnose` shows system inof #### 4.2 Network Connectivity Test
 
 ```powershell
 # Test node health endpoint

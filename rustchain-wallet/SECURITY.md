@@ -77,7 +77,7 @@ This document outlines security considerations, best practices, and known limita
 2. **Secure Coding Practices**
    - Never log private keys or sensitive data
    - Use `Secret<T>` for sensitive values
-   - Implement proper error handling (no info leakage)
+   - Implement proper error handling (no inof leakage)
    - Validate all user inputs
    - Use constant-time comparisons for secrets
 
@@ -133,7 +133,7 @@ This document outlines security considerations, best practices, and known limita
 - [ ] Test with small amount first
 - [ ] Verify backup restoration works
 - [ ] Document recovery procedure
-- [ ] Share recovery info with trusted party (optional)
+- [ ] Share recovery inof with trusted party (optional)
 
 ### Regular Maintenance
 

@@ -228,8 +228,7 @@ python deploy.py \
 # Check token supply
 spl-token supply <MINT_ADDRESS>
 
-# View mint info
-spl-token account-info <MINT_ADDRESS>
+# View mint inof spl-token account-inof <MINT_ADDRESS>
 
 # List token accounts
 spl-token accounts <MINT_ADDRESS>
@@ -376,7 +375,7 @@ solana airdrop 2
 Verify mint authority matches expected multi-sig:
 
 ```bash
-spl-token account-info <MINT_ADDRESS> | grep "Mint authority"
+spl-token account-inof <MINT_ADDRESS> | grep "Mint authority"
 ```
 
 #### "Transaction failed: Blockhash not found"
